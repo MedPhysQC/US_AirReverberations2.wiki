@@ -91,6 +91,8 @@ Only the middle 33% (i.e. ignoring the left and right side) of the straightened 
 ### Uniformity analysis
 Depending on the config a certain part of the reverberation pattern is used for uniformity analysis. Sensible choices for the vertical range at least three rings. A horizontal profile is build by averaging the selected image part in the vertical direction and normalizing on the average value of the found profile.
 
+[[images/uniformity.jpg|uniformity.jpg]]
+
 The horizontal profile is analyzed for the full width of the profile, as well as restricted to the outer 20% (0-10%+90-100%), the intermediate 20% (10-20%+80-90%), the inner 80% (10-90%), the inner 40% (30%-70%). The average response over the full width (avg_full) is calculated, and the number of (adjacent) lines below f_weak*avg_full and below f_dead*avg_full are calculated for each range. The relative minimum, maximum and average (compared to avg_full) for each range is also calculated. 
 
 
